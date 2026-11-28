@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.chelcoach.io/sitemap.xml
+Sitemap: https://chelcoach.io/sitemap.xml

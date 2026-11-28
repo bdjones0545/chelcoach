@@ -118,6 +118,7 @@ export default function Landing() {
         </span>
         <span className="flex items-center gap-4 font-label-sm text-label-sm">
           <span>ChelCoach · NHL Gameplay Coaching</span>
+          <a href="/about.html" className="hover:text-primary">How ChelCoach works</a>
           <Link to="/privacy" className="hover:text-primary">Privacy</Link>
           <Link to="/terms" className="hover:text-primary">Terms</Link>
         </span>
